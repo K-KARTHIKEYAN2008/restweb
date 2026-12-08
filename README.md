@@ -1,5 +1,5 @@
 # Ex.05 Complex Problem: Restaurant Website
-## Date:
+## Date:08-12-2026
 
 ## AIM:
 To develop a static Restaurant website to display the food items and services provided by them.
@@ -257,7 +257,11 @@ Publish the website in Localhost.
 ```
 
 ## OUTPUT:
-
+![alt text](<Screenshot 2026-12-08 185524.png>)
+![alt text](<Screenshot 2026-12-08 185545.png>)
+![alt text](<Screenshot 2026-12-08 185601.png>)
+![alt text](<Screenshot 2026-12-08 185620.png>)
+![alt text](<Screenshot 2026-12-08 185634.png>)
 
 ## RESULT:
 The program for designing static Restaurant website using HTML and CSS is completed successfully.
