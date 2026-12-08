@@ -1,9 +1,6 @@
 # Ex.05 Complex Problem: Restaurant Website
-<<<<<<< HEAD
+
 ## Date:08-12-2026
-=======
-## Date:08/12/2026
->>>>>>> f938dd2edbbcc5d76f9588165d5ae817c0225c8a
 
 ## AIM:
 To develop a static Restaurant website to display the food items and services provided by them.
@@ -261,20 +258,12 @@ Publish the website in Localhost.
 ```
 
 ## OUTPUT:
-<<<<<<< HEAD
+
 ![alt text](<Screenshot 2026-12-08 185524.png>)
 ![alt text](<Screenshot 2026-12-08 185545.png>)
 ![alt text](<Screenshot 2026-12-08 185601.png>)
 ![alt text](<Screenshot 2026-12-08 185620.png>)
 ![alt text](<Screenshot 2026-12-08 185634.png>)
-=======
-<img width="1887" height="642" alt="Screenshot 2026-12-08 185524" src="https://github.com/user-attachments/assets/e105a5e8-6f40-4568-868e-c3860755dc21" />
-<img width="1882" height="760" alt="Screenshot 2026-12-08 185545" src="https://github.com/user-attachments/assets/76d01065-9fa9-4adf-bd06-aee1de1b29b5" />
-<img width="1830" height="542" alt="Screenshot 2026-12-08 185601" src="https://github.com/user-attachments/assets/c6a73b99-9819-42f0-8856-7fdac5c4e333" />
-<img width="1817" height="613" alt="Screenshot 2026-12-08 185620" src="https://github.com/user-attachments/assets/1a01e67d-f220-42bb-9dcf-5fe1ac88d9eb" />
-<img width="1805" height="483" alt="Screenshot 2026-12-08 185634" src="https://github.com/user-attachments/assets/369ed237-93ff-455a-8618-7b11a52c849a" />
-
->>>>>>> f938dd2edbbcc5d76f9588165d5ae817c0225c8a
 
 ## RESULT:
 The program for designing static Restaurant website using HTML and CSS is completed successfully.
